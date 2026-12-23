@@ -35,22 +35,6 @@ These are plans, not finished work.
 - A way to contact an architect
 - A way for people to describe their need and see suitable architects
 
-## What Already Exists
-
-Several platforms already list architects and designers. See [docs/MARKET-NOTES.md](docs/MARKET-NOTES.md) for what I found and what is still unknown. Whether a directory built around clear portfolios, clear registration status and matching by need adds real value is something this project still needs to test.
-
-## Roadmap
-
-See [docs/ROADMAP.md](docs/ROADMAP.md).
-
-## Contributing
-
-Feedback and ideas are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
-
 ## About
 
 I'm a first-year student at IIT Kharagpur. I'm building this because capable architects often don't get noticed, and people find it hard to find the right architect for their need. I'm learning to code and building this project myself, step by step.
-
-## License
-
-[MIT](LICENSE)
